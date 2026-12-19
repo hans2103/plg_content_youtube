@@ -44,3 +44,7 @@ The plugin's layout and stylesheet may be overridden following the Joomla! overr
 - `git push origin --tags`
 - create the release on GitHub
 - `git push origin main`
+
+## License
+
+GNU General Public License version 2 or later; see [LICENSE.txt](LICENSE.txt).
