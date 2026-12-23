@@ -44,16 +44,19 @@ Factory::getApplication()->getDocument()->getWebAssetManager()
 
 $escape = static fn (string $value): string => htmlspecialchars($value, ENT_QUOTES, 'UTF-8');
 
-$thumbnailBase = 'https://img.youtube.com/vi/' . rawurlencode($id) . '/';
-$srcset        = [
+// The two large sizes as WebP: usually 25-55% smaller than the JPEG. For the small sizes WebP is
+// often no smaller, so those stay JPEG. Same host, so the CSP does not change.
+$thumbnailBase     = 'https://img.youtube.com/vi/' . rawurlencode($id) . '/';
+$thumbnailWebpBase = 'https://img.youtube.com/vi_webp/' . rawurlencode($id) . '/';
+$srcset            = [
 	$thumbnailBase . 'mqdefault.jpg 320w',
 	$thumbnailBase . 'hqdefault.jpg 480w',
-	$thumbnailBase . 'sddefault.jpg 640w',
+	$thumbnailWebpBase . 'sddefault.webp 640w',
 ];
 
 // maxresdefault does not exist for every (older) video; only offer it when the site chose it
 if ($params->get('thumbnail_quality', 'hqdefault') === 'maxresdefault') {
-	$srcset[] = $thumbnailBase . 'maxresdefault.jpg 1280w';
+	$srcset[] = $thumbnailWebpBase . 'maxresdefault.webp 1280w';
 }
 
 $playLabel   = $title !== '' ? Text::sprintf('PLG_CONTENT_YOUTUBE_PLAY_VIDEO_TITLE', $title) : Text::_('PLG_CONTENT_YOUTUBE_PLAY_VIDEO');
