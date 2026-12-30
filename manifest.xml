@@ -7,12 +7,12 @@
         <type>plugin</type>
         <client>site</client>
         <folder>content</folder>
-        <version>26.47.1</version>
-        <infourl title="YouTube video embed for Joomla">https://github.com/hans2103/plg_content_youtube/releases/tag/26.47.1</infourl>
+        <version>26.52.0</version>
+        <infourl title="YouTube video embed for Joomla">https://github.com/hans2103/plg_content_youtube/releases/tag/26.52.0</infourl>
         <downloads>
-            <downloadurl type="full" format="zip">https://github.com/hans2103/plg_content_youtube/releases/download/26.47.1/plg_content_youtube.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/hans2103/plg_content_youtube/releases/download/26.52.0/plg_content_youtube.zip</downloadurl>
         </downloads>
-        <sha512>3c9a370d556798c2e7a9a7135b2c49b658aba0990dbebe695e9bd8407bf7d498f2dea6d37f04e352ebabb08b158ffce61a2d81eab2ae767db22ea8ca20fcbc63</sha512>
+        <sha512>c2d6bc5151306cbd9e7e5d037dacc7c89c8b1548243ab689b9c6451a6f8c8e8f1e391e383cf062126df26304f251006b09dbd45d0364be0eb5f3de2656bd9c56</sha512>
         <tags>
             <tag>stable</tag>
         </tags>
