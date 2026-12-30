@@ -52,7 +52,7 @@
 					description="PLG_CONTENT_YOUTUBE_THUMBNAILSIZES_DESC"
 					hint="(min-width: 80rem) 80rem, 100vw"
 					default=""
-					filter="string"
+					filter="raw"
 				/>
 			</fieldset>
 		</fields>
